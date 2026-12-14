@@ -61,11 +61,11 @@ const Header = () => {
                 Home
               </Link>
             </li>
-            <li>
+            {/* <li>
               <Link to="/about" onClick={closeMenu}>
                 About
               </Link>
-            </li>
+            </li> */}
             <li>
               <a href="#faq" onClick={closeMenu}>
                 FAQ
