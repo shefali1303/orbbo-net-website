@@ -1,5 +1,5 @@
 import React from "react";
-import { FiInstagram, FiFacebook, FiMail } from "react-icons/fi";
+import { FiInstagram, FiFacebook, FiMail, FiYoutube } from "react-icons/fi";
 import "./Footer.css";
 import { Link } from "react-router-dom";
 
@@ -9,9 +9,9 @@ const Footer = () => {
       <div className="footer-container">
         {/* Brand */}
         <div className="footer-brand">
-          <a href="#home" className="footer-logo">
+          <Link to="/" className="footer-logo">
             ORBBO
-          </a>
+          </Link>
           <p>
             Bark powder is dried, finely ground tree bark used in cooking,
             traditional wellness, and skincare. Different trees offer different
@@ -27,9 +27,9 @@ const Footer = () => {
             <li>
               <Link to="/">Home</Link>
             </li>
-            <li>
+            {/* <li>
               <a href="#about">About</a>
-            </li>
+            </li> */}
             <li>
               <a href="#faq">FAQ</a>
             </li>
@@ -44,25 +44,31 @@ const Footer = () => {
           <h3>Information</h3>
 
           <ul className="footer-links">
+            {/* <li>
+              <Link to="/about">About Us</Link>
+            </li> */}
             <li>
-              <span>Privacy Policy</span>
+              <Link to="/privacy-policy">Privacy Policy</Link>
             </li>
             <li>
-              <span>Terms & Conditions</span>
+              <Link to="/terms-and-conditions">Terms & Conditions</Link>
+            </li>
+            <li>
+              <Link to="/shipping-policy">Shipping Policy</Link>
             </li>
           </ul>
 
           {/* Social Icons */}
           <div className="footer-socials">
             <span>
-              <FiInstagram size={20} />
+              <FiYoutube size={20} />
             </span>
-            <span>
+            {/* <span>
               <FiFacebook size={20} />
             </span>
             <span>
               <FiMail size={20} />
-            </span>
+            </span> */}
           </div>
         </div>
       </div>

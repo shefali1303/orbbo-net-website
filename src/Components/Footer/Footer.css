@@ -71,6 +71,9 @@
   font-size: 14px;
   transition: color 0.3s ease;
 }
+.footer-links a {
+  cursor: pointer;
+}
 
 .footer-links a:hover {
   color: #ffffff;

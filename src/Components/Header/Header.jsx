@@ -33,8 +33,8 @@ const Header = () => {
           </a> */}
 
           <Link to="/" onClick={closeMenu} className="navbar-logo">
-                ORBBO
-            </Link>
+            ORBBO
+          </Link>
 
           {/* Search Bar */}
           {/* <form className="navbar-search" onSubmit={handleSearch} role="search">
@@ -62,9 +62,9 @@ const Header = () => {
               </Link>
             </li>
             <li>
-              <a href="#about" onClick={closeMenu}>
+              <Link to="/about" onClick={closeMenu}>
                 About
-              </a>
+              </Link>
             </li>
             <li>
               <a href="#faq" onClick={closeMenu}>

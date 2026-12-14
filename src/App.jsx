@@ -1,4 +1,3 @@
-
 // import React from "react";
 // import { Routes, Route } from "react-router-dom";
 // import Header from "./Components/Header/Header";
@@ -15,7 +14,7 @@
 //       <main>
 //         <Hero />
 //         <ProductPage/>
-        
+
 //       </main>
 //        <Footer />
 //     </>
@@ -43,8 +42,6 @@
 //             element={<Contact />}
 //           />
 
-      
-
 //     </Routes>
 
 //   );
@@ -52,10 +49,6 @@
 // }
 
 // export default App;
-
-
-
-
 
 import React from "react";
 import { Routes, Route } from "react-router-dom";
@@ -68,11 +61,15 @@ import Checkout from "./Components/Checkout/Checkout";
 import Contact from "./Components/Contact/Contact";
 import FAQ from "./Components/FAQ/faq";
 import Carousel from "./Components/Carousel/Carousel";
+// import About from "./Components/Pages/About";
+import Terms from "./Components/Pages/Terms";
+import Privacy from "./Components/Pages/Privacy";
+import Shipping from "./Components/Pages/Shipping";
 
 function Home() {
   return (
     <>
-    <Carousel />
+      <Carousel />
       <Hero />
       <ProductPage />
       <FAQ />
@@ -83,7 +80,6 @@ function Home() {
 function App() {
   return (
     <>
-    
       <Header />
 
       <main>
@@ -93,6 +89,13 @@ function App() {
           <Route path="/checkout" element={<Checkout />} />
 
           <Route path="/contact" element={<Contact />} />
+          {/* <Route path="/about" element={<About />} /> */}
+
+          <Route path="/terms-and-conditions" element={<Terms />} />
+
+          <Route path="/privacy-policy" element={<Privacy />} />
+
+          <Route path="/shipping-policy" element={<Shipping />} />
         </Routes>
       </main>
 
