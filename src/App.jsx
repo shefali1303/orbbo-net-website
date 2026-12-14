@@ -1,0 +1,104 @@
+
+// import React from "react";
+// import { Routes, Route } from "react-router-dom";
+// import Header from "./Components/Header/Header";
+// import Footer from "./Components/Footer/Footer";
+// import Hero from "./Components/Hero/Hero";
+// import  ProductPage from "./Components/Product/Product"
+// import Checkout from "./Components/Checkout/Checkout";
+// import Contact from "./Components/Contact/Contact";
+
+// function Home() {
+//   return (
+//     <>
+//       <Header />
+//       <main>
+//         <Hero />
+//         <ProductPage/>
+        
+//       </main>
+//        <Footer />
+//     </>
+//   );
+
+// }
+
+// function App() {
+
+//   return (
+
+//     <Routes>
+
+//       <Route
+//         path="/"
+//         element={<Home />}
+//       />
+//  <Route
+//         path="/checkout"
+//         element={<Checkout/>}
+//       />
+
+//        <Route
+//             path="/contact"
+//             element={<Contact />}
+//           />
+
+      
+
+//     </Routes>
+
+//   );
+
+// }
+
+// export default App;
+
+
+
+
+
+import React from "react";
+import { Routes, Route } from "react-router-dom";
+
+import Header from "./Components/Header/Header";
+import Footer from "./Components/Footer/Footer";
+import Hero from "./Components/Hero/Hero";
+import ProductPage from "./Components/Product/Product";
+import Checkout from "./Components/Checkout/Checkout";
+import Contact from "./Components/Contact/Contact";
+import FAQ from "./Components/FAQ/faq";
+import Carousel from "./Components/Carousel/Carousel";
+
+function Home() {
+  return (
+    <>
+    <Carousel />
+      <Hero />
+      <ProductPage />
+      <FAQ />
+    </>
+  );
+}
+
+function App() {
+  return (
+    <>
+    
+      <Header />
+
+      <main>
+        <Routes>
+          <Route path="/" element={<Home />} />
+
+          <Route path="/checkout" element={<Checkout />} />
+
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
+      </main>
+
+      <Footer />
+    </>
+  );
+}
+
+export default App;

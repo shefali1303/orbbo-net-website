@@ -1,0 +1,78 @@
+import React from "react";
+import { FiInstagram, FiFacebook, FiMail } from "react-icons/fi";
+import "./Footer.css";
+import { Link } from "react-router-dom";
+
+const Footer = () => {
+  return (
+    <footer className="orbbo-footer" id="contact">
+      <div className="footer-container">
+        {/* Brand */}
+        <div className="footer-brand">
+          <a href="#home" className="footer-logo">
+            ORBBO
+          </a>
+          <p>
+            Bark powder is dried, finely ground tree bark used in cooking,
+            traditional wellness, and skincare. Different trees offer different
+            uses—from cinnamon and arjun to neem, bel, and slippery elm.
+          </p>
+        </div>
+
+        {/* Quick Links */}
+        <div className="footer-section">
+          <h3>Quick Links</h3>
+
+          <ul className="footer-links">
+            <li>
+              <Link to="/">Home</Link>
+            </li>
+            <li>
+              <a href="#about">About</a>
+            </li>
+            <li>
+              <a href="#faq">FAQ</a>
+            </li>
+            <li>
+              <Link to="/contact">Contact</Link>
+            </li>
+          </ul>
+        </div>
+
+        {/* Information */}
+        <div className="footer-section">
+          <h3>Information</h3>
+
+          <ul className="footer-links">
+            <li>
+              <span>Privacy Policy</span>
+            </li>
+            <li>
+              <span>Terms & Conditions</span>
+            </li>
+          </ul>
+
+          {/* Social Icons */}
+          <div className="footer-socials">
+            <span>
+              <FiInstagram size={20} />
+            </span>
+            <span>
+              <FiFacebook size={20} />
+            </span>
+            <span>
+              <FiMail size={20} />
+            </span>
+          </div>
+        </div>
+      </div>
+
+      {/* Copyright */}
+      <div className="footer-bottom">
+        <p>© {new Date().getFullYear()} ORBBO All rights reserved.</p>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;

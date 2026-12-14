@@ -1,0 +1,182 @@
+
+/* =========================
+   Carousel Section
+========================= */
+
+.orbbo-carousel {
+  width: 100%;
+  padding: 40px 0;
+  background-color: #ffffff;
+}
+
+.carousel-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.orbbo-swiper {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Carousel Image */
+
+.carousel-slide {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* =========================
+   Navigation Arrows
+========================= */
+
+.orbbo-swiper .swiper-button-next,
+.orbbo-swiper .swiper-button-prev {
+  width: 45px;
+  height: 45px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #263d30;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.orbbo-swiper .swiper-button-next {
+  right: 20px;
+}
+
+.orbbo-swiper .swiper-button-prev {
+  left: 20px;
+}
+
+.orbbo-swiper .swiper-button-next:hover,
+.orbbo-swiper .swiper-button-prev:hover {
+  background-color: #ffffff;
+}
+
+.orbbo-swiper .swiper-button-next::after,
+.orbbo-swiper .swiper-button-prev::after {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.orbbo-swiper .swiper-button-next svg,
+.orbbo-swiper .swiper-button-prev svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* =========================
+   Pagination Dots
+========================= */
+
+.orbbo-swiper .swiper-pagination {
+  bottom: 20px;
+}
+
+.orbbo-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: #ffffff;
+  opacity: 0.6;
+}
+
+.orbbo-swiper .swiper-pagination-bullet-active {
+  background-color: #ffffff;
+  opacity: 1;
+  width: 25px;
+  border-radius: 10px;
+}
+
+/* =========================
+   Tablet - 1024px
+========================= */
+
+@media screen and (max-width: 1024px) {
+  .carousel-container {
+    padding: 0 30px;
+  }
+
+  .carousel-slide {
+    height: 420px;
+  }
+}
+
+/* =========================
+   Mobile - 768px
+========================= */
+
+@media screen and (max-width: 768px) {
+  .orbbo-carousel {
+    padding: 25px 0;
+  }
+
+  .carousel-container {
+    padding: 0 20px;
+  }
+
+  .carousel-slide {
+    height: 320px;
+  }
+
+  .orbbo-swiper .swiper-button-next,
+  .orbbo-swiper .swiper-button-prev {
+    width: 35px;
+    height: 35px;
+  }
+
+  .orbbo-swiper .swiper-button-next {
+    right: 10px;
+  }
+
+  .orbbo-swiper .swiper-button-prev {
+    left: 10px;
+  }
+}
+
+/* =========================
+   Small Mobile - 480px
+========================= */
+
+@media screen and (max-width: 480px) {
+  .orbbo-carousel {
+    padding: 20px 0;
+  }
+
+  .carousel-container {
+    padding: 0 15px;
+  }
+
+  .carousel-slide {
+    height: 230px;
+  }
+
+  .orbbo-swiper .swiper-button-next,
+  .orbbo-swiper .swiper-button-prev {
+    display: none;
+  }
+
+  .orbbo-swiper .swiper-pagination {
+    bottom: 10px;
+  }
+
+  .orbbo-swiper .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+  }
+
+  .orbbo-swiper .swiper-pagination-bullet-active {
+    width: 20px;
+  }
+}
