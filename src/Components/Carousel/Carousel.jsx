@@ -12,9 +12,9 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 
-import slide1 from "../../assets/slide1.png";
-import slide2 from "../../assets/slide2.png";
-import slide3 from "../../assets/slide3.png";
+import slide1 from "../../assets/Slide1.png";
+import slide2 from "../../assets/Slide2.png";
+import slide3 from "../../assets/Slide3.png";
 
 import "./Carousel.css";
 

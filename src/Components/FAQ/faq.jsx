@@ -1,7 +1,7 @@
 
 import React, { useState } from "react";
 import { FiPlus, FiMinus } from "react-icons/fi";
-import "./FAQ.css";
+import "./faq.css";
 
 const faqData = [
   {
