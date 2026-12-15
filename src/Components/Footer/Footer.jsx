@@ -34,6 +34,9 @@ const Footer = () => {
               <a href="#faq">FAQ</a>
             </li>
             <li>
+              <a href="#sourcing">Sourcing</a>
+            </li>
+            <li>
               <Link to="/contact">Customer Support</Link>
             </li>
           </ul>

@@ -72,6 +72,11 @@ const Header = () => {
               </a>
             </li>
             <li>
+              <a href="#sourcing" onClick={closeMenu}>
+                Sourcing
+              </a>
+            </li>
+            <li>
               <Link to="/contact" onClick={closeMenu}>
                 Customer Support
               </Link>
