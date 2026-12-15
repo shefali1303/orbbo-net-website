@@ -65,13 +65,17 @@ import Carousel from "./Components/Carousel/Carousel";
 import Terms from "./Components/Pages/Terms";
 import Privacy from "./Components/Pages/Privacy";
 import Shipping from "./Components/Pages/Shipping";
+import Banner from "./Components/Banner/Banner";
+import SourcingBanner from "./Components/Sourcing/Sourcing";
 
 function Home() {
   return (
     <>
       <Carousel />
       <Hero />
+      <Banner></Banner>
       <ProductPage />
+      <SourcingBanner/>
       <FAQ />
     </>
   );

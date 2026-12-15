@@ -73,7 +73,7 @@ const Header = () => {
             </li>
             <li>
               <Link to="/contact" onClick={closeMenu}>
-                Contact
+                Customer Support
               </Link>
             </li>
           </ul>

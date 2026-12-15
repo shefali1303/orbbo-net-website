@@ -96,6 +96,9 @@
 
 /*  */
 
+.checkout-layout{
+  text-align: left;
+}
 
 
 .checkout-page {
@@ -339,6 +342,7 @@
 
 .product-details {
   flex: 1;
+  /* text-align: left; */
 }
 
 .product-details small {
@@ -411,7 +415,7 @@
   }
 
   .checkout-left {
-    justify-content: center;
+    /* justify-content: center; */
     padding: 24px 20px;
   }
 

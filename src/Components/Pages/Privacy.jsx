@@ -48,7 +48,7 @@ const Privacy = () => {
 
       <p>
         For privacy-related questions, please
-        contact us through our Contact page.
+        contact us through our Customer support page.
       </p>
     </PageLayout>
   );

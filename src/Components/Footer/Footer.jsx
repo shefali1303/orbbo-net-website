@@ -34,7 +34,7 @@ const Footer = () => {
               <a href="#faq">FAQ</a>
             </li>
             <li>
-              <Link to="/contact">Contact</Link>
+              <Link to="/contact">Customer Support</Link>
             </li>
           </ul>
         </div>
@@ -60,15 +60,24 @@ const Footer = () => {
 
           {/* Social Icons */}
           <div className="footer-socials">
-            <span>
-              <FiYoutube size={20} />
-            </span>
             {/* <span>
+              <FiYoutube size={20} />
+            </span> */}
+
+            <a
+              href="https://www.youtube.com/@Orbbo-com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch video on YouTube"
+            >
+              <FiYoutube size={20} />
+            </a>
+            <span>
               <FiFacebook size={20} />
             </span>
             <span>
               <FiMail size={20} />
-            </span> */}
+            </span>
           </div>
         </div>
       </div>

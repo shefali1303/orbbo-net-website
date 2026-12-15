@@ -121,9 +121,11 @@ const ProductPage = () => {
                 {variant.size}
               </button>
             ))}
+            <p style={{padding:"10px"}}>✅Express Shipping | High Quality | Trusted by 4k+ Customers</p>
           </div>
+          
         </div>
-
+        
         {/* Buy Now Button */}
         <button
           type="button"

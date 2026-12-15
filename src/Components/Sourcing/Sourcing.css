@@ -1,0 +1,222 @@
+/* =========================
+   Sourcing Banner
+========================= */
+
+.sourcing-banner {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 50px 0;
+  font-family: Arial, sans-serif;
+}
+
+.sourcing-container {
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 0 60px;
+  display: grid;
+  grid-template-columns: 40% 60%;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Left Content
+========================= */
+
+.sourcing-content {
+  text-align: left;
+  padding-right: 40px;
+  border-right: 1px solid #e5e5e5;
+}
+
+.sourcing-content h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(26px, 2.2vw, 40px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #408219;
+  margin: 0 0 45px;
+}
+
+/* =========================
+   Bullet Points
+========================= */
+
+.sourcing-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.sourcing-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.sourcing-list li::before {
+  content: "";
+  width: 11px;
+  height: 11px;
+  min-width: 11px;
+  background-color: #111111;
+  border-radius: 50%;
+  margin-top: 7px;
+}
+
+.sourcing-list h3 {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #111111;
+  margin: 0 0 8px;
+}
+
+.sourcing-list p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #333333;
+  margin: 0;
+}
+
+/* =========================
+   Right Image
+========================= */
+
+.sourcing-image {
+  width: 100%;
+  min-width: 0;
+  padding-left: 50px;
+}
+
+.sourcing-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+/* =========================
+   Tablet - 1024px
+========================= */
+
+@media screen and (max-width: 1024px) {
+  .sourcing-banner {
+    padding: 40px 0;
+  }
+
+  .sourcing-container {
+    grid-template-columns: 50% 50%;
+    padding: 0 30px;
+  }
+
+  .sourcing-content {
+    padding-right: 25px;
+  }
+
+  .sourcing-content h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .sourcing-list {
+    gap: 20px;
+  }
+
+  .sourcing-list li {
+    gap: 15px;
+  }
+
+  .sourcing-list h3 {
+    font-size: 16px;
+  }
+
+  .sourcing-list p {
+    font-size: 14px;
+  }
+
+  .sourcing-image {
+    padding-left: 25px;
+  }
+}
+
+/* =========================
+   Mobile - 768px
+========================= */
+
+@media screen and (max-width: 768px) {
+  .sourcing-banner {
+    padding: 35px 0;
+  }
+
+  .sourcing-container {
+    grid-template-columns: 1fr;
+    padding: 0 20px;
+    gap: 30px;
+  }
+
+  .sourcing-content {
+    padding-right: 0;
+    border-right: none;
+  }
+
+  .sourcing-content h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .sourcing-image {
+    padding-left: 0;
+  }
+
+  .sourcing-list p {
+    font-size: 15px;
+  }
+}
+
+/* =========================
+   Small Mobile - 480px
+========================= */
+
+@media screen and (max-width: 480px) {
+  .sourcing-banner {
+    padding: 25px 0;
+  }
+
+  .sourcing-container {
+    padding: 0 15px;
+    gap: 25px;
+  }
+
+  .sourcing-content h2 {
+    font-size: 24px;
+  }
+
+  .sourcing-list {
+    gap: 18px;
+  }
+
+  .sourcing-list li {
+    gap: 12px;
+  }
+
+  .sourcing-list li::before {
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+  }
+
+  .sourcing-list h3 {
+    font-size: 15px;
+  }
+
+  .sourcing-list p {
+    font-size: 14px;
+  }
+}

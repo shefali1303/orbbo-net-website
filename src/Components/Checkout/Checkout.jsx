@@ -665,9 +665,9 @@ const Checkout = ({ storeName = "Orbbo", onCheckout }) => {
   return (
     <div className="checkout-page">
       {/* Checkout Header */}
-      <header className="checkout-header">
+      {/* <header className="checkout-header">
         <h1>{storeName}</h1>
-      </header>
+      </header> */}
 
       {/* Mobile Order Summary */}
       <button
@@ -803,7 +803,7 @@ const Checkout = ({ storeName = "Orbbo", onCheckout }) => {
             </button>
 
             {/* Footer Policies */}
-            <footer className="checkout-footer">
+            {/* <footer className="checkout-footer">
               <a href="/refund-policy">Refund policy</a>
 
               <a href="/shipping-policy">Shipping policy</a>
@@ -811,7 +811,7 @@ const Checkout = ({ storeName = "Orbbo", onCheckout }) => {
               <a href="/privacy-policy">Privacy policy</a>
 
               <a href="/terms">Terms of service</a>
-            </footer>
+            </footer> */}
           </form>
         </div>
 

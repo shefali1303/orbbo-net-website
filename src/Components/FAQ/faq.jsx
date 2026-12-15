@@ -22,7 +22,7 @@ const faqData = [
   {
     question: "How can I contact your team?",
     answer:
-      "You can reach our team through the Contact page.",
+      "You can reach our team through the Customer support page.",
   },
 ];
 
