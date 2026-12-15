@@ -32,12 +32,12 @@ const SourcingBanner = () => {
       <div className="sourcing-container">
 
         {/* Left Content */}
-        <div className="sourcing-content">
+        <div className="sourcing-content" id="sourcing">
           <h2>
             HOW ORBBO APPROACHES BOTANICAL SOURCING
           </h2>
 
-          <ul className="sourcing-list">
+          <ul className="sourcing-list" >
             {sourcingData.map((item, index) => (
               <li key={index}>
                 <div>

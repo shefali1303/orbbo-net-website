@@ -501,7 +501,7 @@ const Checkout = ({ storeName = "Orbbo", onCheckout }) => {
 
   const shippingCost = cartItems.reduce(
     (total, item) =>
-      total + (item.id === "variant-2-2lbs" ? 50 : 30) * item.quantity,
+      total + (item.id === "variant-2-2lbs" ? 0 : 0) * item.quantity,
     0,
   );
 
