@@ -14,7 +14,7 @@ const product = {
     {
       id: "variant-50g",
       size: "50g",
-      price: 1,
+      price: 49,
     },
     {
       id: "variant-100g",

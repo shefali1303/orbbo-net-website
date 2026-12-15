@@ -1,5 +1,6 @@
 import React from "react";
-import sourcingImage from "../../assets/image.png";
+// import sourcingImage from "../../assets/image.png";
+import sourcingImage from "../../assets/mimosa-worldwide.png"
 import "./Sourcing.css";
 
 const sourcingData = [
